@@ -1,14 +1,8 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/yagya/HireReady/main/public/vite.svg" alt="HireReady Logo" width="80" height="80">
+  
   <h1 align="center">HireReady</h1>
   <p align="center">
     <strong>AI-Powered Resume Analyzer & Career Opportunities Guide 🚀</strong>
-  </p>
-  <p align="center">
-    <a href="https://github.com/yagya/HireReady/issues"><img src="https://img.shields.io/github/issues/yagya/HireReady" alt="Issues"></a>
-    <a href="https://github.com/yagya/HireReady/network/members"><img src="https://img.shields.io/github/forks/yagya/HireReady" alt="Forks"></a>
-    <a href="https://github.com/yagya/HireReady/stargazers"><img src="https://img.shields.io/github/stars/yagya/HireReady" alt="Stars"></a>
-    <a href="https://github.com/yagya/HireReady/blob/main/LICENSE"><img src="https://img.shields.io/github/license/yagya/HireReady" alt="License"></a>
   </p>
 </div>
 

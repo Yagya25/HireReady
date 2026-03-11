@@ -42,7 +42,7 @@ Ensure you have [Node.js](https://nodejs.org/) and npm installed.
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/HireReady.git
+git clone https://github.com/Yagya25/HireReady.git
 cd HireReady/skillforge
 ```
 
